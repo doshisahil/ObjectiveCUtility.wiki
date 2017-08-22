@@ -1,1 +1,1 @@
-Custome Side Bar
+Custom Side Bar
